@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.5.0"
 benManesVersions = "0.67.0"
-liquibase = "5.0.4"
+liquibase = "5.0.5"
 jooq = "3.21.10"
 sqlite = "3.55.0.0"
 h2 = "2.5.252"

@@ -21,7 +21,7 @@ buildscript {
         // classpath versions must be kept in sync with gradle/libs.versions.toml.
         classpath("org.jooq:jooq-codegen:3.21.10")
         classpath("com.h2database:h2:2.5.252")
-        classpath("org.liquibase:liquibase-core:5.0.4")
+        classpath("org.liquibase:liquibase-core:5.0.5")
     }
 }
 
